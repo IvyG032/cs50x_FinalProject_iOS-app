@@ -1,0 +1,17 @@
+import Foundation
+import SwiftData
+
+@Model
+class Task {
+    var id: UUID
+    var taskName: String
+    var dueDate: Date
+
+    init(id: UUID, taskName: String, dueDate: Date) {
+        self.id = id
+        self.taskName = taskName
+        self.dueDate = dueDate
+    }
+}
+
+
